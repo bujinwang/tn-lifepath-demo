@@ -1,0 +1,39 @@
+{
+  "name": "TN LifePath · Engineer a Different Future",
+  "short_name": "LifePath",
+  "id": "./",
+  "start_url": "./index.html#book",
+  "scope": "./",
+  "description": "Explore Ling Huang’s book and methodology, use practical support tools and plan together.",
+  "display": "standalone",
+  "background_color": "#fffef9",
+  "theme_color": "#fffef9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Software",
+      "url": "./index.html#software"
+    },
+    {
+      "name": "My space",
+      "url": "./index.html#my-space"
+    },
+    {
+      "name": "Parent space",
+      "url": "./index.html#parent-space"
+    }
+  ]
+}
